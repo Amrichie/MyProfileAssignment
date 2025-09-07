@@ -1,0 +1,17 @@
+body{
+    text-align: start;
+    background-repeat: no-repeat;
+    background-position: start;
+    background-size: cover;
+}
+
+img{
+    width: 200px;
+    object-fit: cover;
+    height: 250px;
+    border-radius: 20px;
+    background-color: #fff;
+    padding: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}
+
