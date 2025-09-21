@@ -1,4 +1,5 @@
 body{
+    font-family: "Roboto", sans-serif, monospace;
     text-align: start;
     background-repeat: no-repeat;
     background-position: start;
@@ -13,5 +14,6 @@ img{
     background-color: #fff;
     padding: 10px;
     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+    bord
 }
 
